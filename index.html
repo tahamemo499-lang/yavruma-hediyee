@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sana Özel ❤️</title>
+    <style>
+        body {
+            background-color: #ffeef8;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 500px;
+            width: 100%;
+        }
+        h1 { color: #ff4b72; margin-bottom: 10px; }
+        p { color: #555; line-height: 1.6; font-size: 1.1em; }
+        .date {
+            background: #ffe0e9;
+            color: #d6336c;
+            padding: 8px 15px;
+            border-radius: 15px;
+            display: inline-block;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .btn {
+            background-color: #ff4b72;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 1em;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: background 0.3s;
+            margin-top: 15px;
+        }
+        .btn:hover { background-color: #e63956; }
+        #extra-message { margin-top: 20px; display: none; color: #d6336c; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="date">✨ İyi Ki Varsın ✨</div>
+        <h1>İyi Ki Hayatımdasın ❤️</h1>
+        <p>
+            Yavrum senii çoooookkkk seviyorummm Yanımda olduğun her an, günümü güzelleştirmeye yetiyor. 
+            Sana küçük bir dijital bir hediye yapmak istedim...
+        </p>
+
+        <button class="btn" onclick="sayfaAcsin()">Tıkla ❤️</button>
+        <p id="extra-message">Seni çok seviyorummm yavrummm iyii kii varsınnnn 💕</p>
+    </div>
+
+    <script>
+        function sayfaAcsin() {
+            document.getElementById('extra-message').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
